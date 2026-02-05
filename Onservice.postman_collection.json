@@ -1,0 +1,120 @@
+{
+  "info": {
+    "_postman_id": "8d4c69e8-bb7f-4472-9b14-2f2810b8f81a",
+    "name": "Onservice",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "12684698",
+    "_collection_link": "https://go.postman.co/collection/12684698-8d4c69e8-bb7f-4472-9b14-2f2810b8f81a?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Journeys",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"username\": \"user\",\n    \"password\": \"admin\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8000/api/v1/journeys/",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "v1",
+            "journeys",
+            ""
+          ],
+          "query": [
+            {
+              "key": "origin",
+              "value": "MDE",
+              "type": "text",
+              "disabled": true
+            },
+            {
+              "key": "page_size",
+              "value": "2",
+              "type": "text",
+              "disabled": true
+            },
+            {
+              "key": "page",
+              "value": "2",
+              "type": "text",
+              "disabled": true
+            },
+            {
+              "key": "departure_time__date",
+              "value": "2026-02-03",
+              "type": "text",
+              "disabled": true
+            },
+            {
+              "key": "flight_number",
+              "value": "XX8473",
+              "type": "text",
+              "disabled": true
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Search",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/api/v1/journeys/search/?origin=MDE&destination=CLO&date=2026-02-02",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "v1",
+            "journeys",
+            "search",
+            ""
+          ],
+          "query": [
+            {
+              "key": "origin",
+              "value": "MDE"
+            },
+            {
+              "key": "destination",
+              "value": "CLO"
+            },
+            {
+              "key": "date",
+              "value": "2026-02-02"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
